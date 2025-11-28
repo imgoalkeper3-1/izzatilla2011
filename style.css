@@ -1,0 +1,31 @@
+.birinchisi {
+    background-color: red;
+    color: black;text-align: center;
+
+}
+.ikkinchisi {
+    color: blue;
+}
+.ikkinchisia {
+    color: red;
+    background-color: yellow;
+    border: 15px;
+}
+.one {
+   background-color: blueviolet;
+   color: white; 
+}
+.two {
+    background-color: blue;
+    color: white;
+
+}
+.tree {
+    background-color: green;
+    color: white;
+
+}
+.fort {
+    background-color: red;
+    color: white;
+}
